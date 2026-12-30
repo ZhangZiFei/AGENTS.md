@@ -34,6 +34,8 @@
 
 创建处理标准（Request Handling Standards） skill 时，基于默认处理标准做针对特定情形的适配修改，命名规范为 `rhs-<skill-name>`。
 
+只有处理标准功能的 skills ，即用于替代默认处理标准的 skills 才能命名为 `rhs-<skill-name>`，其他用于特定功能的 skills 不应使用此命名规范。
+
 #### 默认处理标准
 
 对现有内容进行分析包括且不限于代码、知识库等。
